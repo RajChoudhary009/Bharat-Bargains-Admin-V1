@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ColorRing } from 'react-loader-spinner';
 import axios from 'axios'; // Import Axios
-// import Header from '../Header'
+import Header from '../Header'
 import { SERVER_API_URL } from '../../server/server';
 import Sidebar from '../Sidebar'
 
@@ -247,7 +247,7 @@ const Banner = () => {
 
     return (
         <>
-            {/* <Header /> */}
+            <Header />
             <div className='main-layout'>
                 <div className='sidebar-layout'>
                     <Sidebar />

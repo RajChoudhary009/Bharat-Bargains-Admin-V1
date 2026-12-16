@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
 import Sidebar from "../Sidebar";
+import Header from '../Header'
 import { SERVER_API_URL } from '../../server/server';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
@@ -38,7 +39,7 @@ const Seller = () => {
         // ✅ Confirmation Alert
         const confirmAction = window.confirm(
             `Confirm ${type} Change\n\nDo you really want to change the user's ${type} to "${field}"?\n\nClick OK to proceed or Cancel to go back.`
-          );
+        );
 
         if (!confirmAction) {
             return; // ❌ User clicked NO
@@ -142,7 +143,7 @@ const Seller = () => {
     return (
         <>
             <ToastContainer position="top-right" autoClose={4000} />
-
+            <Header />
             <div className="main-layout">
                 <div className="sidebar-layout">
                     <Sidebar />
@@ -152,7 +153,7 @@ const Seller = () => {
                         <div className="seller-page-container">
 
                             <div className="seller-page-header">
-                                <h2 className="seller-page-title">Sellers Management</h2>
+                                <h1 className="bbdash-title">Sellers Management</h1>
                             </div>
 
                             <div className="seller-table-wrapper">

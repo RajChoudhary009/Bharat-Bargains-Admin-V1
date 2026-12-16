@@ -69,7 +69,7 @@ const Bargains = () => {
     }
     return (
         <>
-            {/* <Header /> */}
+            <Header />
             <div className='main-layout'>
                 <div className='sidebar-layout'>
                     <Sidebar />

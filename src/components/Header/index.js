@@ -1,38 +1,48 @@
-import schoollogo2 from '../../Assest/schoollogo2.jpeg'
+import { NavLink } from "react-router-dom";
 
-import './index.css'
+import "./index.css";
+
+// Change labels, icons and paths here only
+const NAV_ITEMS = [
+    { label: "Home", icon: "🏠", to: "/" },
+    { label: "Messages", icon: "💬", to: "/messages" },
+    { label: "Customers", icon: "👥", to: "/customers" },
+    { label: "Projects", icon: "📁", to: "/projects" },
+    { label: "Resources", icon: "📦", to: "/resources" },
+    { label: "Help", icon: "❓", to: "/help" },
+];
 
 const Header = () => (
-    <div className="header">
-        <div className="header__logo" style={{width:"26%"}}>
-            <img src={schoollogo2} alt="schoollogo2" className="logo"/> 
-        </div>
-                 
-        <nav className="navbar">
-            <ul className="navbar__menu">
-                <li className="navbar__item">
-                    <a href="#" className="navbar__link"><i data-feather="home"></i><span>Home</span> </a>
-                </li>
-                <li className="navbar__item">
-                    <a href="#" className="navbar__link"><i data-feather="message-square"></i><span>Messages</span></a>
-                </li>
-                <li className="navbar__item">
-                    <a href="#" className="navbar__link"><i data-feather="users"></i><span>Customers</span></a>
-                </li>
-                <li className="navbar__item">
-                    <a href="#" className="navbar__link"><i data-feather="folder"></i><span>Projects</span></a>
-                </li>
-                <li className="navbar__item">
-                    <a href="#" className="navbar__link"><i data-feather="archive"></i><span>Resources</span></a>
-                </li>
-                <li className="navbar__item">
-                    <a href="#" className="navbar__link"><i data-feather="help-circle"></i><span>Help</span></a>
-                </li>
-                {/* <li className="navbar__item">
-                    <a href="#" className="navbar__link"><i data-feather="settings"></i><span>Settings</span></a>
-                </li> */}
-            </ul>
-        </nav>
+    <div className="main-header">
+        <header className="bbhead">
+            <div className="bbhead-brand-wrap">
+            <h1 className="bbdash-title">Bharat Bargain Admin Seller Hub</h1>
+            </div>
+
+            <nav className="bbhead-nav" aria-label="Main menu">
+                <ul className="bbhead-menu">
+                    {NAV_ITEMS.map((item) => (
+                        <li key={item.label}>
+                            <NavLink
+                                to={item.to}
+                                end={item.to === "/"}
+                                title={item.label}
+                                aria-label={item.label}
+                                className={({ isActive }) =>
+                                    isActive ? "bbhead-link bbhead-link-active" : "bbhead-link"
+                                }
+                            >
+                                <span className="bbhead-icon" aria-hidden="true">
+                                    {item.icon}
+                                </span>
+                                <span className="bbhead-label">{item.label}</span>
+                            </NavLink>
+                        </li>
+                    ))}
+                </ul>
+            </nav>
+        </header>
     </div>
-)
-export default Header
+);
+
+export default Header;

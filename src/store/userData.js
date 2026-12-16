@@ -8,6 +8,7 @@ const UserContext = createContext(null);
 export const UserProvider = ({ children }) => {
   const [user, setUser] = useState(null); // admin / logged user
   const [isLoggedIn, setIsLoggedIn] = useState(false);
+  console.log("object", user)
 
   const login = (userData) => {
     setUser(userData);

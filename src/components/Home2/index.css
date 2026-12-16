@@ -1,5 +1,6 @@
 /* ===========================
-   AMAZON / FLIPKART STYLE FILTER UI
+   ORDER FILTER UI (gold premium theme)
+   Same class names as before, only colours changed.
 =========================== */
 
 .order-filter-container {
@@ -8,12 +9,12 @@
   border-radius: 14px;
   padding: 22px;
   margin-bottom: 24px;
-  border: 1px solid #e5e7eb;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  border: 1px solid #eadfbf;
+  box-shadow: 0 2px 10px rgba(120, 90, 10, 0.1);
 }
 
 /* HEADER */
-.filter-header{
+.filter-header {
   width: 96%;
   display: flex;
   align-items: center;
@@ -21,50 +22,56 @@
   padding: 18px 24px;
   margin-bottom: 24px;
   border-radius: 18px;
-  background: linear-gradient(135deg, #2874f0 0%, #0f5bd3 100%);
+  background: linear-gradient(135deg, #1c1710 0%, #2e2615 100%);
+  border: 1px solid rgba(201, 162, 39, 0.45);
   box-shadow:
-      0 10px 30px rgba(40, 116, 240, 0.25),
-      inset 0 1px 1px rgba(255,255,255,0.2);
+    0 10px 30px rgba(60, 45, 5, 0.3),
+    inset 0 1px 1px rgba(230, 200, 90, 0.2);
   position: relative;
   overflow: hidden;
 }
 
 /* glossy effect */
-.filter-header::before{
+.filter-header::before {
   content: "";
   position: absolute;
   top: -40px;
   right: -40px;
   width: 180px;
   height: 180px;
-  background: rgba(255,255,255,0.12);
+  background: rgba(201, 162, 39, 0.16);
   border-radius: 50%;
 }
 
-.filter-header::after{
+.filter-header::after {
   content: "";
   position: absolute;
   bottom: -50px;
   left: -50px;
   width: 160px;
   height: 160px;
-  background: rgba(255,255,255,0.08);
+  background: rgba(201, 162, 39, 0.1);
   border-radius: 50%;
 }
 
-.filter-title{
+.filter-title {
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 28px;
-  font-weight: 800;
-  color: #fff;
+  font-weight: 700;
   margin: 0;
   letter-spacing: 0.3px;
   position: relative;
   z-index: 2;
+  background: linear-gradient(135deg, #f4dd8a, #c9a227 55%, #e6c85a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #e6c85a;
 }
 
-.filter-subtitle{
+.filter-subtitle {
   font-size: 14px;
-  color: rgba(255,255,255,0.88);
+  color: #e8dcb4;
   margin-top: 6px;
   font-weight: 400;
   position: relative;
@@ -73,34 +80,17 @@
 }
 
 /* optional badge */
-.filter-badge{
-  background: rgba(255,255,255,0.18);
+.filter-badge {
+  background: rgba(201, 162, 39, 0.18);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255,255,255,0.18);
-  color: #fff;
+  border: 1px solid rgba(230, 200, 90, 0.5);
+  color: #f4dd8a;
   padding: 10px 18px;
   border-radius: 12px;
   font-size: 13px;
   font-weight: 600;
   position: relative;
   z-index: 2;
-}
-
-/* mobile */
-@media(max-width:768px){
-
-  .filter-header{
-      padding: 16px;
-      border-radius: 14px;
-  }
-
-  .filter-title{
-      font-size: 22px;
-  }
-
-  .filter-subtitle{
-      font-size: 13px;
-  }
 }
 
 /* MAIN FILTER GRID */
@@ -112,16 +102,16 @@
 
 /* FILTER CARD */
 .filter-card {
-  background: #f9fafb;
-  border: 1px solid #e5e7eb;
+  background: #fbf6e6;
+  border: 1px solid #eadfbf;
   border-radius: 14px;
   padding: 16px;
   transition: all 0.25s ease;
 }
 
 .filter-card:hover {
-  border-color: #2874f0;
-  box-shadow: 0 6px 20px rgba(40,116,240,0.12);
+  border-color: #c9a227;
+  box-shadow: 0 6px 20px rgba(201, 162, 39, 0.22);
   transform: translateY(-2px);
 }
 
@@ -130,7 +120,7 @@
   display: block;
   font-size: 13px;
   font-weight: 700;
-  color: #374151;
+  color: #5a4d28;
   margin-bottom: 10px;
 }
 
@@ -140,12 +130,12 @@
 .date-input {
   width: 100%;
   height: 46px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #d9c98d;
   border-radius: 10px;
   padding: 0 14px;
   font-size: 14px;
   background: #fff;
-  color: #111827;
+  color: #1c1710;
   outline: none;
   transition: all 0.2s ease;
 }
@@ -153,8 +143,8 @@
 .filter-input:focus,
 .filter-select:focus,
 .date-input:focus {
-  border-color: #2874f0;
-  box-shadow: 0 0 0 4px rgba(40,116,240,0.12);
+  border-color: #c9a227;
+  box-shadow: 0 0 0 4px rgba(201, 162, 39, 0.2);
 }
 
 /* SEARCH BOX */
@@ -168,7 +158,7 @@
   left: 14px;
   transform: translateY(-50%);
   font-size: 15px;
-  color: #6b7280;
+  color: #a67c00;
 }
 
 .search-wrapper .filter-input {
@@ -200,23 +190,29 @@
   transition: all 0.25s ease;
 }
 
+.filter-btn:focus-visible {
+  outline: 3px solid #a67c00;
+  outline-offset: 2px;
+}
+
 .apply-btn {
-  background: #2874f0;
-  color: #fff;
+  background: linear-gradient(135deg, #e6c85a, #c9a227 55%, #a67c00);
+  color: #1c1710;
 }
 
 .apply-btn:hover {
-  background: #1d63d1;
+  filter: brightness(1.07);
   transform: translateY(-1px);
 }
 
 .reset-btn {
-  background: #f3f4f6;
-  color: #111827;
+  background: #f1ece0;
+  color: #1c1710;
+  border: 1px solid #e0d4aa;
 }
 
 .reset-btn:hover {
-  background: #e5e7eb;
+  background: #e8dfc6;
 }
 
 /* ACTIVE FILTERS */
@@ -228,9 +224,9 @@
 }
 
 .filter-chip {
-  background: #eff6ff;
-  color: #1d4ed8;
-  border: 1px solid #bfdbfe;
+  background: #fbf1cf;
+  color: #8a6500;
+  border: 1px solid #e6d38a;
   padding: 8px 14px;
   border-radius: 999px;
   font-size: 13px;
@@ -238,26 +234,38 @@
 }
 
 /* MOBILE */
-@media(max-width:768px){
-
-  .order-filter-container{
-      padding: 16px;
+@media (max-width: 768px) {
+  .order-filter-container {
+    padding: 16px;
   }
 
-  .filter-grid{
-      grid-template-columns: 1fr;
+  .filter-header {
+    padding: 16px;
+    border-radius: 14px;
   }
 
-  .date-box{
-      flex-direction: column;
+  .filter-title {
+    font-size: 22px;
   }
 
-  .filter-actions{
-      flex-direction: column;
-      align-items: stretch;
+  .filter-subtitle {
+    font-size: 13px;
   }
 
-  .filter-btn{
-      width: 100%;
+  .filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .date-box {
+    flex-direction: column;
+  }
+
+  .filter-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-btn {
+    width: 100%;
   }
 }

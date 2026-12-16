@@ -1,167 +1,177 @@
+
 /* main container */
-
-.seller-page-container{
-    padding:30px;
-    background:#f6f7fb;
-    min-height:100vh;
+.seller-page-container {
+    padding: 30px;
+    /* Same background as the dashboard: dark espresso band on top, fading into champagne with gold dots */
+    background:
+      radial-gradient(circle at 1px 1px, rgba(201, 162, 39, 0.12) 1px, transparent 0) 0 0 / 22px 22px,
+      linear-gradient(180deg, #1c1710 0, #2e2615 170px, #f3e9c6 170px, #fbf6e6 100%);
+    background-repeat: repeat, no-repeat;
+    min-height: 100vh;
     width: 99%;
+    box-sizing: border-box;
+  }
+  
+  /* header */
+  .seller-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: #e8dcb4; /* any text or button in the header sits on the dark band */
+  }
+  
+  .seller-page-title {
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    margin: 0;
+    background: linear-gradient(135deg, #f4dd8a, #c9a227 55%, #e6c85a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #e6c85a;
+  }
+  
+  /* table wrapper (scrolls sideways on small screens instead of cutting columns) */
+  .seller-table-wrapper {
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #eadfbf;
+    box-shadow: 0 2px 10px rgba(120, 90, 10, 0.12);
+    overflow-x: auto;
+  }
+  
+  /* table */
+  .seller-main-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+  }
+  
+  /* table head */
+  .seller-table-head {
+    background: linear-gradient(135deg, #1c1710, #2e2615);
+    color: #e6c85a;
+    border-bottom: 2px solid #c9a227;
+  }
+  
+  .seller-head-row th {
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-align: center;
+  }
+  
+  /* body */
+  .seller-table-body td {
+    padding: 14px;
+    text-align: center;
+    font-size: 14px;
+    color: #3b3220;
+    border-bottom: 1px solid #f3ecd4;
+  }
+  
+  /* row hover */
+  .seller-body-row:hover {
+    background: #fffaea;
+    transition: 0.3s;
+  }
+  
+  /* name column */
+  .seller-col-name {
+    font-weight: 700;
+    color: #1c1710;
+  }
+  
+  /* email */
+  .seller-col-email {
+    color: #6b5d33;
+  }
+  
+  /* status */
+  .seller-status-active {
+    background: #e6f3e6;
+    color: #2f7a33;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+  .seller-status-inactive {
+    background: #fbe9e6;
+    color: #b3382c;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+  /* product numbers */
+  .seller-col-eyewear,
+  .seller-col-footwear,
+  .seller-col-clothings,
+  .seller-col-bags,
+  .seller-col-jewellery {
+    font-weight: 700;
+    color: #1c1710;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  
+  /* approved badge (gold) */
+  .seller-approved {
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 20px;
+    background: #fbf1cf;
+    color: #8a6500;
+    border: 1px solid #e6d38a;
+    transition: 0.3s;
+  }
+  
+  /* pending badge (cream with dashed border, so it looks "waiting") */
+  .seller-pending {
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 20px;
+    background: #f1ece0;
+    color: #6b5d33;
+    border: 1px dashed #bfae78;
+    transition: 0.3s;
+  }
+  
+  /* hover effect */
+  .seller-approved:hover {
+    background: linear-gradient(135deg, #e6c85a, #c9a227 55%, #a67c00);
+    color: #1c1710;
+    border-color: #c9a227;
+    cursor: pointer;
+  }
+  
+  .seller-pending:hover {
+    background: #6b5d33;
+    color: #fff;
+    border-color: #6b5d33;
+    cursor: pointer;
+  }
+  
+  /* mobile */
+  @media (max-width: 768px) {
+    .seller-page-container {
+      padding: 16px;
     }
-    
-    /* header */
-    
-    .seller-page-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    margin-bottom:25px;
+  
+    .seller-page-title {
+      font-size: 22px;
     }
-    
-    .seller-page-title{
-    font-size:26px;
-    font-weight:600;
-    color:#333;
-    }
-    
-    /* table wrapper */
-    
-    .seller-table-wrapper{
-    background:#fff;
-    border-radius:10px;
-    box-shadow:0 2px 10px rgba(0,0,0,0.08);
-    overflow:hidden;
-    }
-    
-    /* table */
-    
-    .seller-main-table{
-    width:100%;
-    border-collapse:collapse;
-    }
-    
-    /* table head */
-    
-    .seller-table-head{
-    background:#1e293b;
-    color:#fff;
-    }
-    
-    .seller-head-row th{
-    padding:14px;
-    font-size:14px;
-    font-weight:500;
-    text-align:center;
-    }
-    
-    /* body */
-    
-    .seller-table-body td{
-    padding:14px;
-    text-align:center;
-    font-size:14px;
-    color:#444;
-    border-bottom:1px solid #eee;
-    }
-    
-    /* row hover */
-    
-    .seller-body-row:hover{
-    background:#f8fafc;
-    transition:0.3s;
-    }
-    
-    /* name column */
-    
-    .seller-col-name{
-    font-weight:500;
-    color:#222;
-    }
-    
-    /* email */
-    
-    .seller-col-email{
-    color:#555;
-    }
-    
-    /* status */
-    
-    .seller-status-active{
-    background:#d1fae5;
-    color:#059669;
-    padding:5px 12px;
-    border-radius:20px;
-    font-size:12px;
-    font-weight:500;
-    }
-    
-    .seller-status-inactive{
-    background:#fee2e2;
-    color:#dc2626;
-    padding:5px 12px;
-    border-radius:20px;
-    font-size:12px;
-    font-weight:500;
-    }
-    
-    /* product numbers */
-    
-    .seller-col-eyewear,
-    .seller-col-footwear,
-    .seller-col-clothings,
-    .seller-col-bags,
-    .seller-col-jewellery{
-    font-weight:500;
-    color:#0f172a;
-    }
-
-    
-
-
-
-    /* table column */
-
-.seller-col-footwear{
-    text-align:center;
-    font-weight:500;
-    }
-    
-    /* approved badge */
-    
-    .seller-approved{
-    display:inline-block;
-    padding:6px 14px;
-    font-size:12px;
-    font-weight:600;
-    border-radius:20px;
-    background:#e0f2fe;
-    color:#0284c7;
-    border:1px solid #bae6fd;
-    transition:0.3s;
-    }
-    
-    /* pending badge */
-    
-    .seller-pending{
-    display:inline-block;
-    padding:6px 14px;
-    font-size:12px;
-    font-weight:600;
-    border-radius:20px;
-    background:#fef9c3;
-    color:#ca8a04;
-    border:1px solid #fde68a;
-    transition:0.3s;
-    }
-    
-    /* hover effect */
-    
-    .seller-approved:hover{
-    background:#0284c7;
-    color:#fff;
-    cursor:pointer;
-    }
-    
-    .seller-pending:hover{
-    background:#ca8a04;
-    color:#fff;
-    cursor:pointer;
-    }
+  }

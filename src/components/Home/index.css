@@ -467,3 +467,421 @@
     }
   }
   
+
+
+
+
+
+
+
+
+  /* BHARAT BARGAIN */
+
+ /*
+  Bharat Bargain admin dashboard (gold premium theme)
+  Note: .main-layout, .sidebar-layout and .component-layout are NOT styled here,
+  so your existing rules for them stay exactly as they are.
+  Every other class starts with "bbdash-" so other pages are not affected.
+*/
+
+.bbdash-bg {
+  --gold: #c9a227;
+  --gold-light: #e6c85a;
+  --gold-deep: #a67c00;
+  --champagne: #fbf6e6;
+  --ink: #1c1710;
+  --ink-soft: #2e2615;
+  --line: #eadfbf;
+
+  min-height: 100vh;
+  /* Dark espresso band on top, fading into champagne with a faint gold dot pattern */
+  background:
+    radial-gradient(circle at 1px 1px, rgba(201, 162, 39, 0.12) 1px, transparent 0) 0 0 / 22px 22px,
+    linear-gradient(180deg, #1c1710 0, #2e2615 170px, #f3e9c6 170px, #fbf6e6 100%);
+  background-repeat: repeat, no-repeat;
+}
+
+.bbdash-page {
+  width: 1130px;
+  margin: 0 auto;
+  padding: 22px 22px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-family: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  color: var(--ink);
+}
+
+/* ---------- Header ---------- */
+.bbdash-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.bbdash-title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  background: linear-gradient(135deg, #f4dd8a, #c9a227 55%, #e6c85a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--gold-light);
+}
+
+.bbdash-subtitle {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #e8dcb4;
+}
+
+.bbdash-header-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.bbdash-action {
+  background: transparent;
+  color: var(--gold-light);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bbdash-action:hover {
+  background: linear-gradient(135deg, #e6c85a, #c9a227);
+  color: var(--ink);
+}
+
+.bbdash-action:focus-visible,
+.bbdash-tab:focus-visible,
+.bbdash-btn-gold:focus-visible,
+.bbdash-select:focus-visible {
+  outline: 3px solid var(--gold-deep);
+  outline-offset: 2px;
+}
+
+.bbdash-action:focus-visible {
+  outline-color: var(--gold-light);
+}
+
+/* ---------- Stat cards ---------- */
+.bbdash-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.bbdash-stat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--tone);
+  box-shadow: 0 2px 8px rgba(120, 90, 10, 0.12);
+}
+
+.bbdash-tone-gold {
+  --tone: #c9a227;
+  --tone-bg: #fbf1cf;
+}
+.bbdash-tone-bronze {
+  --tone: #a8672a;
+  --tone-bg: #f7e6d3;
+}
+.bbdash-tone-green {
+  --tone: #3d8b40;
+  --tone-bg: #e6f3e6;
+}
+.bbdash-tone-red {
+  --tone: #b3382c;
+  --tone-bg: #fbe9e6;
+}
+
+.bbdash-stat-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  border-radius: 50%;
+  background: var(--tone-bg);
+}
+
+.bbdash-stat-label {
+  margin: 0;
+  font-size: 13px;
+  color: #6b5f3f;
+}
+
+.bbdash-stat-value {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+  margin: 2px 0;
+}
+
+.bbdash-change {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.bbdash-up {
+  color: #2f7a33;
+}
+
+.bbdash-down {
+  color: #b3382c;
+}
+
+/* ---------- Cards and rows ---------- */
+.bbdash-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+.bbdash-card {
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(120, 90, 10, 0.12);
+  min-width: 0;
+}
+
+.bbdash-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.bbdash-card-title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+}
+
+.bbdash-muted {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #7a6d49;
+}
+
+/* ---------- Tabs ---------- */
+.bbdash-tabs {
+  display: flex;
+  background: var(--champagne);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 3px;
+}
+
+.bbdash-tab {
+  border: none;
+  background: none;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b5f3f;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.bbdash-tab-active {
+  background: linear-gradient(135deg, #e6c85a, #c9a227);
+  color: var(--ink);
+}
+
+/* ---------- Chart ---------- */
+.bbdash-chart {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bbdash-grid-line {
+  stroke: #eadfbf;
+  stroke-dasharray: 4 4;
+}
+
+.bbdash-bar {
+  fill: #e3cf8f;
+  transition: fill 0.2s ease;
+}
+
+.bbdash-bar:hover {
+  fill: #c9a227;
+}
+
+.bbdash-bar-top {
+  fill: #a67c00;
+}
+
+.bbdash-axis-text {
+  font-size: 11px;
+  fill: #7a6d49;
+}
+
+/* ---------- Lists ---------- */
+.bbdash-list {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+}
+
+.bbdash-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid #f3ecd4;
+  font-size: 14px;
+}
+
+.bbdash-list li:last-child {
+  border-bottom: none;
+}
+
+.bbdash-list-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: var(--champagne);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+.bbdash-list-name {
+  flex: 1;
+}
+
+/* ---------- Table ---------- */
+.bbdash-select {
+  padding: 7px 10px;
+  border: 1px solid #d9c98d;
+  border-radius: 4px;
+  font-size: 13px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.bbdash-table-wrap {
+  overflow-x: auto;
+}
+
+.bbdash-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 520px;
+}
+
+.bbdash-table th {
+  text-align: left;
+  padding: 10px 8px;
+  font-size: 13px;
+  color: #5a4d28;
+  background: var(--champagne);
+  border-bottom: 2px solid var(--gold);
+}
+
+.bbdash-table td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #f3ecd4;
+}
+
+.bbdash-table tbody tr:hover {
+  background: #fffaea;
+}
+
+.bbdash-order-id {
+  font-weight: 700;
+  color: var(--gold-deep);
+}
+
+.bbdash-empty {
+  text-align: center;
+  color: #7a6d49;
+  padding: 24px 8px;
+}
+
+/* ---------- Badges and buttons ---------- */
+.bbdash-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bbdash-badge-green {
+  background: #e6f3e6;
+  color: #2f7a33;
+}
+.bbdash-badge-gold {
+  background: #fbf1cf;
+  color: #8a6500;
+}
+.bbdash-badge-cream {
+  background: #f1ece0;
+  color: #6b5f3f;
+}
+.bbdash-badge-red {
+  background: #fbe9e6;
+  color: #b3382c;
+}
+
+.bbdash-btn-gold {
+  width: 100%;
+  border: none;
+  border-radius: 3px;
+  padding: 11px;
+  background: linear-gradient(135deg, #e6c85a, #c9a227 55%, #a67c00);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.bbdash-btn-gold:hover {
+  filter: brightness(1.07);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .bbdash-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .bbdash-page {
+    padding: 16px 12px 32px;
+  }
+
+  .bbdash-title {
+    font-size: 23px;
+  }
+}

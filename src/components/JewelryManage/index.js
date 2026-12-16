@@ -136,8 +136,9 @@ const ManageImage = () => {
                 body: JSON.stringify(payload), // Send payload as JSON
             });
 
+            // const result = await response.json();
+
             if (response.ok) {
-                // Update the local product list
                 setProducts((prevProducts) =>
                     prevProducts.map((product) =>
                         product.product_id === editProduct.product_id

@@ -1,4 +1,4 @@
-.sidebar-layout {
+/* .sidebar-layout {
     flex: 0 0 250px;
   }
   
@@ -9,7 +9,7 @@
     justify-content: flex-start;
   }
   
-  /* Product Card */
+  
   .product-card {
     display: flex;
     flex-direction: row;
@@ -28,7 +28,7 @@
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
   }
   
-  /* Image Section */
+ 
   .image-container {
     flex: 2;
     display: flex;
@@ -45,7 +45,7 @@
     border-radius: 5px ;
   }
   
-  /* Details Section */
+ 
   .details-container {
     text-align: left;
     flex: 2;
@@ -77,7 +77,7 @@
     color: #222;
   }
   
-  /* Action Buttons */
+
   .action-buttons {
     display: flex;
     gap: 10px;
@@ -114,7 +114,7 @@
     transform: scale(1.05);
   }
   
-  /* Responsive Design */
+
   @media (max-width: 768px) {
     .product-card {
         flex-direction: column;
@@ -131,21 +131,19 @@
   }
   
   
-  /* Popup Overlay */
+
   .popup-overlay {
     position: fixed;
     top: -1% !important;
     left: 10% !important;
     width: 100%;
     height: 90vh !important;
-    /* background-color: rgba(0, 0, 0, 0.7); */
-    /* background-color: #fff; */
     display: flex;
     align-items: flex-start;
     z-index: 1000;
   }
   
-  /* Popup Content */
+
   .popup-content {
     background: #fff;
     padding: 20px;
@@ -157,7 +155,7 @@
     text-align: center;
   }
   
-  /* Close Button */
+ 
   .close-btn {
     position: absolute;
     top: 10px;
@@ -169,7 +167,7 @@
     color: #333;
   }
   
-  /* Popup Image */
+
   .popup-image {
     width: 100%;
     height: 350px;
@@ -177,13 +175,10 @@
     border-radius: 10px;
   }
   
-  /* Popup Details */
+
   .popup-details {
-    /* text-align: left; */
     display: flex;
     justify-content: space-between;
-    /* flex-direction: column; */
-    /* align-items: flex-start; */
     width: 98%;
     padding-left: 20px;
     overflow-y: scroll;
@@ -203,7 +198,6 @@
   .product-image:hover {
     transform: scale(1.1);
   }
-  /* Popup Title */
   .popup-title {
     font-size: 24px;
     font-weight: 700;
@@ -213,14 +207,12 @@
     letter-spacing: 0.5px;
   }
   
-  /* Product Details */
   .popup-details p {
     text-align: left;
     text-align: justify !important;
     font-size: 16px;
     line-height: 1.6;
     color: #555;
-    /* margin: 10px 0; */
     width: 48% !important;
   }
   
@@ -233,18 +225,18 @@
     text-align: left;
     font-size: 15px;
     line-height: 1.7;
-    color: #1f2937;       /* slate gray – soft & readable */
+    color: #1f2937;       
     margin: 10px 0;
     width: 50%;
   }
   
   .popup-details strong {
     font-weight: 600;
-    color: #5d99d4;      /* deep charcoal – heading feel */
+    color: #5d99d4;      
   }
   
   
-  /* Highlighted Price */
+
   .popup-price {
     font-size: 20px;
     font-weight: 700;
@@ -258,7 +250,7 @@
     color: #777;
   }
   
-  /* Additional Details */
+
   .popup-details span {
     display: inline-block;
     font-size: 14px;
@@ -269,13 +261,13 @@
     margin-right: 5px;
   }
   
-  /* Highlight Text */
+
   .popup-details .highlight {
     color: #4caf50;
     font-weight: bold;
   }
   
-  /* Responsive Typography */
+
   @media (max-width: 768px) {
     .popup-title {
       font-size: 20px;
@@ -290,9 +282,7 @@
     }
   }
   
-  /* edit popup */
-  
-  /* Overlay for Popup */
+ 
   .popup-overlay {
     position: fixed;
     top: 10% !important;
@@ -306,7 +296,7 @@
     align-items: center;
   }
   
-  /* Popup Content */
+ 
   .popup-content {
     background-color: #fff;
     width: 500px;
@@ -318,7 +308,7 @@
     animation: fadeIn 0.3s ease-in-out;
   }
   
-  /* Close Button */
+
   .close-btn {
     position: absolute;
     top: 10px;
@@ -334,7 +324,7 @@
     color: #f44336;
   }
   
-  /* Form Group */
+
   .form-group {
     margin-bottom: 15px;
   }
@@ -365,7 +355,7 @@
     border-color: #4caf50;
   }
   
-  /* Buttons */
+
   button {
     background-color: #4caf50;
     color: white;
@@ -385,13 +375,13 @@
     cursor: not-allowed;
   }
   
-  /* Error Message */
+ 
   .error-message {
     color: #f44336;
     font-size: 13px;
   }
   
-  /* Animation */
+
   @keyframes fadeIn {
     from {
         opacity: 0;
@@ -404,7 +394,7 @@
   }
   
   
-  /* General Styles */
+
   .unique-overlay {
     position: fixed;
     top: 0%;
@@ -416,7 +406,7 @@
     justify-content: center;
     align-items: center;
     z-index: 9999;
-    overflow: auto; /* Allows scrolling when content overflows */
+    overflow: auto;
   }
   
   .unique-container {
@@ -430,7 +420,7 @@
   }
   
   
-  /* Close Button */
+
   .unique-close-btn {
     position: absolute;
     top: 14%;
@@ -441,8 +431,8 @@
     color: #333;
     cursor: pointer;
     padding: 10px;
-    z-index: 100; /* Ensure it stays on top */
-    transition: color 0.3s ease; /* Smooth transition on hover */
+    z-index: 100; 
+    transition: color 0.3s ease; 
   }
   .unique-title-wrapper {
     position: relative;
@@ -461,13 +451,13 @@
   }
   
   .unique-close-btn:hover {
-    color: #f00; /* Change color on hover (e.g., red) */
+    color: #f00; 
   }
   
-  /* Optional: Add a subtle shadow to the button */
+  
   .unique-close-btn:focus {
     outline: none;
-    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Blue outline on focus */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
   }
   
   .unique-title {
@@ -504,7 +494,7 @@
     border-radius: 4px;
     box-sizing: border-box;
     letter-spacing: 0.6px;
-    /* text-transform: uppercase; */
+    
   }
   
   .unique-input:focus,
@@ -537,7 +527,7 @@
   .unique-textarea {
     resize: vertical;
     height: 100px;
-    max-height: 150px; /* Limits the height of the textarea */
+    max-height: 150px; 
   }
   
   .unique-btn,
@@ -564,12 +554,12 @@
     height: 40px;
   }
   
-  /* Optional: Add spacing for the form groups */
+  
   .unique-form-group + .unique-form-group {
     margin-top: 15px;
   }
   
-  /* Additional styling for specific input types */
+  
   #productPrice,
   #discount,
   #countInStock {
@@ -580,7 +570,7 @@
     width: 100%;
   }
   
-  /* Container Styles */
+  
   .search-popup {
     display: flex;
     justify-content: center;
@@ -598,7 +588,7 @@
     padding: 10px;
   }
   
-  /* Input Styles */
+ 
   .search-product-input {
     padding: 8px 12px;
     border: 1px solid #ccc;
@@ -628,7 +618,7 @@
     border-color: #28a745;
   }
   
-  /* Button Styles */
+ 
   .search-button {
     padding: 8px 16px;
     background-color: #007bff;
@@ -644,7 +634,7 @@
     background-color: #0056b3;
   }
   
-  /* Responsive Design */
+  
   @media (max-width: 600px) {
     .search-input-container {
         flex-direction: column;
@@ -671,4 +661,623 @@
     font-size: 25px;
     color: red;
     font-weight: 800;
+  } */
+
+
+  
+
+
+
+
+
+  /*
+  Product list, popups and search (gold premium theme)
+  Same class names as before, so your JSX does not need any change.
+  Duplicate rules from the old file are merged with the SAME final result,
+  and the global "button" rule is now scoped to the edit popup only.
+*/
+
+.component-layout-modified{
+  padding: 30px;
+    background:
+      radial-gradient(circle at 1px 1px, rgba(201, 162, 39, 0.12) 1px, transparent 0) 0 0 / 22px 22px,
+      linear-gradient(180deg, #1c1710 0, #2e2615 170px, #f3e9c6 170px, #fbf6e6 100%);
+    background-repeat: repeat, no-repeat;
+    min-height: 100vh;
+    width: 99%;
+    box-sizing: border-box;
+}
+
+.sidebar-layout {
+  flex: 0 0 250px;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+/* ---------- Product card ---------- */
+.product-card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(120, 90, 10, 0.12), 0 0 0 1px #eadfbf;
+  overflow: hidden;
+  width: 450px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 290px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(201, 162, 39, 0.3), 0 0 0 1px #c9a227;
+}
+
+/* Image section */
+.image-container {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  height: 150px;
+  margin-top: 20px;
+}
+
+.product-image {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.product-image:hover {
+  transform: scale(1.1);
+}
+
+/* Details section */
+.details-container {
+  text-align: left;
+  flex: 2;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow-y: auto;
+}
+
+.details-container h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #1c1710;
+}
+
+.details-container p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #6b5f3f;
+}
+
+.details-container p strong {
+  color: #1c1710;
+}
+
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-button,
+.delete-button {
+  padding: 10px 15px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, filter 0.2s ease;
+}
+
+.edit-button {
+  background: linear-gradient(135deg, #e6c85a, #c9a227 55%, #a67c00);
+  color: #1c1710;
+  font-weight: 700;
+}
+
+.delete-button {
+  background-color: #b3382c;
+  color: #fff;
+}
+
+.edit-button:hover {
+  filter: brightness(1.08);
+  transform: scale(1.05);
+}
+
+.delete-button:hover {
+  background-color: #8f2d22;
+  transform: scale(1.05);
+}
+
+.edit-button:focus-visible,
+.delete-button:focus-visible {
+  outline: 3px solid #a67c00;
+  outline-offset: 2px;
+}
+
+/* Responsive card */
+@media (max-width: 768px) {
+  .product-card {
+    flex-direction: column;
+    width: 100%;
   }
+
+  .image-container {
+    border-radius: 10px 10px 0 0;
+  }
+
+  .product-image {
+    border-radius: 10px 10px 0 0;
+  }
+}
+
+/* ---------- View popup and edit popup ---------- */
+.popup-overlay {
+  position: fixed;
+  top: 10% !important;
+  left: 10% !important;
+  width: 100%;
+  height: 90vh !important;
+  background-color: rgba(28, 23, 16, 0.6);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 500px;
+  height: 90%;
+  max-width: 90%;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(60, 45, 5, 0.35), 0 0 0 1px rgba(201, 162, 39, 0.45);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #1c1710;
+}
+
+.close-btn:hover {
+  color: #b3382c;
+}
+
+.popup-image {
+  width: 100%;
+  height: 350px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.popup-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1c1710;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+.popup-details {
+  display: flex;
+  justify-content: space-between;
+  width: 98%;
+  padding-left: 20px;
+  overflow-y: auto;
+  height: 430px;
+  flex-wrap: wrap;
+}
+
+.popup-details p {
+  text-align: justify !important;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #3b3220;
+  margin: 10px 0;
+  width: 48% !important;
+}
+
+.popup-details strong {
+  font-weight: 600;
+  color: #8a6500;
+}
+
+.popup-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #8a6500;
+  margin: 10px 0;
+}
+
+.popup-price small {
+  font-size: 14px;
+  font-weight: 400;
+  color: #6b5d33;
+}
+
+.popup-details span {
+  display: inline-block;
+  font-size: 14px;
+  color: #6b5d33;
+  background-color: #f4ecd2;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-right: 5px;
+}
+
+.popup-details .highlight {
+  color: #3d8b40;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .popup-title {
+    font-size: 20px;
+  }
+
+  .popup-details p {
+    font-size: 14px;
+  }
+
+  .popup-price {
+    font-size: 18px;
+  }
+}
+
+/* ---------- Edit popup form ---------- */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #3b3220;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d9c98d;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #3b3220;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #c9a227;
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.2);
+}
+
+/*
+  Buttons inside the edit popup only.
+  The old file styled EVERY button in the app green; :where() keeps the same
+  low priority but limits it to the popup, so other pages are not affected.
+*/
+:where(.popup-content) button {
+  background: linear-gradient(135deg, #e6c85a, #c9a227 55%, #a67c00);
+  color: #1c1710;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+:where(.popup-content) button:hover {
+  filter: brightness(1.07);
+}
+
+:where(.popup-content) button:disabled {
+  background: #d9d2bd;
+  color: #6b5d33;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #b3382c;
+  font-size: 13px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ---------- Add / edit product form (unique-*) ---------- */
+.unique-overlay {
+  position: fixed;
+  top: 0%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(28, 23, 16, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow: auto;
+}
+
+.unique-container {
+  background: linear-gradient(135deg, #fbf6e6, #f3e9c6);
+  padding: 20px;
+  border-radius: 10px;
+  width: 690px;
+  box-shadow: 0 10px 30px rgba(60, 45, 5, 0.3), 0 0 0 1px rgba(201, 162, 39, 0.5);
+  max-height: 89vh;
+  overflow-y: auto;
+}
+
+.unique-close-btn {
+  position: absolute;
+  top: 14%;
+  right: 1%;
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+  color: #1c1710;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 100;
+  transition: color 0.3s ease;
+}
+
+.unique-close-btn:hover {
+  color: #b3382c;
+}
+
+.unique-close-btn:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(201, 162, 39, 0.6);
+}
+
+.unique-title-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1c1710, #2e2615) !important;
+  border: 1px solid rgba(201, 162, 39, 0.5);
+  padding: 14px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(60, 45, 5, 0.4);
+  width: 95%;
+  height: 30px;
+  margin-bottom: 20px;
+}
+
+.unique-title {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e6c85a;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.unique-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.unique-form-group {
+  margin-bottom: 15px;
+}
+
+.unique-form-group + .unique-form-group {
+  margin-top: 15px;
+}
+
+.unique-label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #3b3220;
+}
+
+.unique-input,
+.unique-select,
+.unique-textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  background-color: #fff;
+  border: 1px solid #d9c98d;
+  border-radius: 6px;
+  box-sizing: border-box;
+  letter-spacing: 0.6px;
+  color: #1c1710;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.unique-input:focus,
+.unique-select:focus,
+.unique-textarea:focus {
+  outline: none;
+  border-color: #c9a227;
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.25);
+}
+
+.unique-textarea {
+  resize: vertical;
+  height: 100px;
+  max-height: 150px;
+}
+
+.unique-select {
+  height: 40px;
+}
+
+.unique-btn,
+.unique-btn-disabled {
+  padding: 10px;
+  background: linear-gradient(135deg, #e6c85a, #c9a227 55%, #a67c00);
+  color: #1c1710;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.unique-btn:hover {
+  filter: brightness(1.07);
+}
+
+.unique-btn-disabled {
+  background: #d9d2bd;
+  color: #6b5d33;
+  cursor: not-allowed;
+}
+
+#productPrice,
+#discount,
+#countInStock,
+#color {
+  width: 100%;
+}
+
+/* ---------- Search bar ---------- */
+.search-popup {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 4px;
+  width: 100%;
+}
+
+.search-input-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background: linear-gradient(135deg, #1c1710, #2e2615);
+  border-bottom: 2px solid #c9a227;
+  padding: 10px;
+}
+
+.search-product-input {
+  padding: 8px 12px;
+  border: 1px solid #d9c98d;
+  border-radius: 4px;
+  font-size: 16px;
+  width: 93% !important;
+  transition: border-color 0.3s;
+}
+
+.search-product-input:focus {
+  outline: none;
+  border-color: #c9a227;
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.3);
+}
+
+.min-price-input,
+.max-price-input {
+  padding: 8px 12px;
+  border: 1px solid #d9c98d;
+  border-radius: 4px;
+  font-size: 16px;
+  width: 120px;
+  text-align: center;
+  transition: border-color 0.3s;
+}
+
+.min-price-input:focus,
+.max-price-input:focus {
+  outline: none;
+  border-color: #c9a227;
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.3);
+}
+
+.search-button {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #e6c85a, #c9a227 55%, #a67c00);
+  color: #1c1710;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: filter 0.3s;
+}
+
+.search-button:hover {
+  filter: brightness(1.08);
+}
+
+@media (max-width: 600px) {
+  .search-input-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-product-input,
+  .min-price-input,
+  .max-price-input,
+  .search-button {
+    width: 100%;
+  }
+}
+
+/* ---------- Not found message ---------- */
+.not-found-container {
+  position: fixed;
+  top: 3%;
+  left: 30%;
+  background: linear-gradient(135deg, #1c1710, #2e2615);
+  border: 1px solid #c9a227;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.not-found-massage {
+  font-size: 25px;
+  color: #e6c85a;
+  font-weight: 800;
+}
