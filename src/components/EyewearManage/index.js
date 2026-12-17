@@ -177,7 +177,7 @@ const EyewearManage = () => {
                 </div>
                 <ToastContainer position="top-right" autoClose={4000} />
 
-                <div className="component-layout">
+                <div className="component-layout component-layout-modified">
 
                     <div className="product-list">
                         {products.length > 0 ? (
