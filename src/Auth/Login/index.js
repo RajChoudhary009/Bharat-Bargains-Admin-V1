@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import axios from "axios";
 import { useNavigate, Link } from "react-router-dom";
 import { ToastContainer, toast } from 'react-toastify';
+import { SERVER_API_URL } from '../../server/server'
 import logo from "../../Assest/logo.jpeg";
 import "./index.css";
 
@@ -35,7 +36,7 @@ const Login = () => {
         try {
             setLoading(true);
 
-            const response = await axios.post("http://localhost:8000/api/admin/login",
+            const response = await axios.post(`${SERVER_API_URL}/api/admin/login`,
                 {
                     email: formData.email,
                     password: formData.password,
